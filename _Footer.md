@@ -1,1 +1,1 @@
-Designd by Hüseyin **TUNÇ**
+Designed by Hüseyin **TUNÇ**
